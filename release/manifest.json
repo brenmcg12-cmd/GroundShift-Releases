@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "product": "GroundShift",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "runtime": "4.8-stable",
   "file": "GroundShift.pck",
-  "bytes": 17743608,
-  "sha256": "636b87355a5eee898f33ff048493c91df077d7a27965bc8be29e3c7614966320",
-  "notes": "DZ380 digging hotfix. Teeth-first spawn and reset, deliberate stick-in and curl take priority over automatic grading, reduced upward force during active cutting, heel-contact hint. R resets an empty machine to the starting pad. V8 saves retained. Automated Linux tests passed. Windows and hardware input pending."
+  "bytes": 17743832,
+  "sha256": "21ba4697ce6c6e7f003bf95b3d5e10b87cc7233ba1d1d0aff8301979f047ae45",
+  "notes": "DZ380 vertical digging fix. Teeth pointing down can penetrate and cut even when the bucket mouth faces sideways. Ground contact supports the load through the cut and curl. Includes 0.8.1 startup pose and cutting force fixes. V8 saves and joystick mappings retained. Linux headless tests, Windows hardware pending."
 }
