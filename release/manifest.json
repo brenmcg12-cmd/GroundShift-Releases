@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "product": "GroundShift",
+  "version": "0.2.0",
+  "runtime": "4.8-stable",
+  "file": "GroundShift.pck",
+  "bytes": 9149548,
+  "sha256": "d2265a5e6f11c38b6dbbcc125cc63cf5b03f26aaa7ff7bea546be0c0b1d8bf15",
+  "notes": "V0.2 \u2014 corrected bucket mounting, pedal neutral calibration, independent track controls."
+}
