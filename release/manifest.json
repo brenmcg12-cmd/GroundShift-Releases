@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "product": "GroundShift",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "runtime": "4.8-stable",
   "file": "GroundShift.pck",
-  "bytes": 17712068,
-  "sha256": "7830fb3807bc0f84b22af84612abc800774d3d0f0b476ae4e88b392a7ecb9091",
-  "notes": "Physics playtest: rigid-body chassis, gravity, ground support and load transfer, force-limited traction, soil-contact reactions, pressure/flow-limited hydraulics, material-dependent cutting, conserved rut displacement and loose soil settling. F3 opens live physics telemetry. Both fleet machines retain cab displays, bindings and contracts. V5 checkpoints are separate from V4. Headless tests: excavator 0.681 m\u00b3 cut/dump and loader 1.945 m\u00b3 cut/dump with conserved soil mass; both partial loads. Heightfield terrain and force-limited animated linkages remain approximations; Windows hardware QA pending."
+  "bytes": 17727768,
+  "sha256": "b3f4e5e4cd0523aa7a5607edd1484b1d8ff6f679050fdcd50be68c0630136c94",
+  "notes": "Volumetric soil playtest: sparse independent solid intervals and true air gaps, bounded bank-edge cuts, physical underside and floor collisions, supported roof retention and unsupported bank collapse, material density layers, gravity-limited deposition, preserved mass and volume. F3 now reports subsurface void and roof collapse volumes. Terrain chunks reduced to 12 m for local rebuilds. V6 saves separate from V5. Passed 16 Linux headless regressions including 32.6025 m\u00b3 cut/dump conservation and live cavity collision at a chunk seam. Both machines and controls unchanged in this soil-focused release. 0.75 m lateral resolution, simplified support rule, top-height vehicle support, no moisture/compaction or granular in-bucket flow yet; Windows testing pending."
 }
