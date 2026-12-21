@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "product": "GroundShift",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "runtime": "4.8-stable",
   "file": "GroundShift.pck",
-  "bytes": 17743832,
-  "sha256": "21ba4697ce6c6e7f003bf95b3d5e10b87cc7233ba1d1d0aff8301979f047ae45",
-  "notes": "DZ380 vertical digging fix. Teeth pointing down can penetrate and cut even when the bucket mouth faces sideways. Ground contact supports the load through the cut and curl. Includes 0.8.1 startup pose and cutting force fixes. V8 saves and joystick mappings retained. Linux headless tests, Windows hardware pending."
+  "bytes": 17744504,
+  "sha256": "2e31d97b116ee4eb6505c38ecee9b2596a0553fa6140af8d20c0db16e8998e94",
+  "notes": "DZ380 full bucket pull fix. Stick-in and curl keep moving at rated capacity with reduced speed under load. Excess soil moves ahead and spills to the sides. Applies to GP and grading buckets in automatic dig mode. V8 saves retained. Linux headless checks passed including mid-pull fill, both full attachments and the loader. Windows hardware pending."
 }
