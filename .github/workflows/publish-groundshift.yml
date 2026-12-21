@@ -6,6 +6,7 @@ on:
     paths:
       - 'release/manifest.json'
       - 'release/GroundShift.pck'
+      - 'release/parts/**'
 permissions:
   contents: write
 concurrency:
@@ -24,12 +25,20 @@ jobs:
         run: |
           set -eu
           python3 - <<'PY'
-          import hashlib, json, pathlib, re
+          import hashlib, json, pathlib, re, shutil
           p = pathlib.Path('release/GroundShift.pck')
           m = json.loads(pathlib.Path('release/manifest.json').read_text(encoding='utf-8'))
           assert m['schema'] == 1 and m['product'] == 'GroundShift'
           assert m['runtime'] == '4.8-stable' and m['file'] == p.name
           assert re.fullmatch(r'(0|[1-9][0-9]{0,5})\.(0|[1-9][0-9]{0,5})\.(0|[1-9][0-9]{0,5})', m['version'])
+          if not p.exists():
+              parts = sorted(pathlib.Path('release/parts').glob('part-*'))
+              assert parts and [x.name for x in parts] == [f'part-{i:02d}' for i in range(len(parts))]
+              assert sum(x.stat().st_size for x in parts) == m['bytes']
+              with p.open('wb') as out:
+                  for part in parts:
+                      with part.open('rb') as src:
+                          shutil.copyfileobj(src, out)
           assert p.stat().st_size == m['bytes']
           with p.open('rb') as f:
               assert f.read(4) == b'GDPC'
