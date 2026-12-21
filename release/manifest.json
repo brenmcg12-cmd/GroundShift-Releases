@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "product": "GroundShift",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "runtime": "4.8-stable",
   "file": "GroundShift.pck",
-  "bytes": 17690064,
-  "sha256": "df8cd8a80ee2a4623216c57d26574cce958a60d3312c2e642e14f74a869e8278",
-  "notes": "Fleet & Quarry: original DRZ WL966 articulated wheel loader with working hydraulics, spinning wheels, rear axle, live cab instruments and payload weighing. First-person walking and machine entry (X), interchangeable empty stationary buckets (B), 240 x 240 m fully diggable quarry with three contracts and sandbox (M), continuous day/night (F8), dynamic engine/hydraulic audio, improved terrain shading and grade displays, saved fleet and migrated older checkpoints. C cab/exterior, V inspect screens, F2 controls, Space park brake. The build is an early playtest; heightfield and kinematic dynamics are approximations."
+  "bytes": 17712068,
+  "sha256": "7830fb3807bc0f84b22af84612abc800774d3d0f0b476ae4e88b392a7ecb9091",
+  "notes": "Physics playtest: rigid-body chassis, gravity, ground support and load transfer, force-limited traction, soil-contact reactions, pressure/flow-limited hydraulics, material-dependent cutting, conserved rut displacement and loose soil settling. F3 opens live physics telemetry. Both fleet machines retain cab displays, bindings and contracts. V5 checkpoints are separate from V4. Headless tests: excavator 0.681 m\u00b3 cut/dump and loader 1.945 m\u00b3 cut/dump with conserved soil mass; both partial loads. Heightfield terrain and force-limited animated linkages remain approximations; Windows hardware QA pending."
 }
