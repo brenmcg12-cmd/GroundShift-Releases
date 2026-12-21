@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "product": "GroundShift",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "runtime": "4.8-stable",
   "file": "GroundShift.pck",
-  "bytes": 17744504,
-  "sha256": "2e31d97b116ee4eb6505c38ecee9b2596a0553fa6140af8d20c0db16e8998e94",
-  "notes": "DZ380 full bucket pull fix. Stick-in and curl keep moving at rated capacity with reduced speed under load. Excess soil moves ahead and spills to the sides. Applies to GP and grading buckets in automatic dig mode. V8 saves retained. Linux headless checks passed including mid-pull fill, both full attachments and the loader. Windows hardware pending."
+  "bytes": 17745544,
+  "sha256": "a9230a756d77aa3892703363f7ff92217bcb36c4a12441c6ef28f4387b1b9d12",
+  "notes": "DZ380 GP and grading buckets keep cutting teeth-down and pulling through soil at all fill levels in automatic mode. Inverted vertical mouse look by default. F2 now saves independent camera X and Y inversion. V8 save format unchanged. Tested headless on Linux. Windows hardware pending."
 }
