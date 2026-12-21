@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "product": "GroundShift",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "runtime": "4.8-stable",
   "file": "GroundShift.pck",
-  "bytes": 17727768,
-  "sha256": "b3f4e5e4cd0523aa7a5607edd1484b1d8ff6f679050fdcd50be68c0630136c94",
-  "notes": "Volumetric soil playtest: sparse independent solid intervals and true air gaps, bounded bank-edge cuts, physical underside and floor collisions, supported roof retention and unsupported bank collapse, material density layers, gravity-limited deposition, preserved mass and volume. F3 now reports subsurface void and roof collapse volumes. Terrain chunks reduced to 12 m for local rebuilds. V6 saves separate from V5. Passed 16 Linux headless regressions including 32.6025 m\u00b3 cut/dump conservation and live cavity collision at a chunk seam. Both machines and controls unchanged in this soil-focused release. 0.75 m lateral resolution, simplified support rule, top-height vehicle support, no moisture/compaction or granular in-bucket flow yet; Windows testing pending."
+  "bytes": 17739336,
+  "sha256": "01649c6c506f7fa84718a9724e675256dc9883a5b485a0ef6431263b4baed476",
+  "notes": "Physics-only moving soil release. Gravity-driven conserved discharge parcels with impact-based delivery; bucket load free surface and dynamic center of mass; cutting wedge, full-bucket pushing, side overflow, manual spread and grade (T, remappable), extra resistance. F3 material telemetry. V7 saves airborne soil and heaps; reads older checkpoints without overwriting them. Linux headless machine cycles, full 4.1 m\u00b3 loader push, material-flow/grade/spill conservation, V6 migration, cavity and input regressions, packaged launch passed. Bulk approximations, not individual grain simulation. Windows playtest pending."
 }
