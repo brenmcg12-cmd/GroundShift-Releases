@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "product": "GroundShift",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "runtime": "4.8-stable",
   "file": "GroundShift.pck",
-  "bytes": 17743160,
-  "sha256": "c8a23bb42ab5e8b0c29aceffde43bbc656bd6ac3707b8f537dcb5e71fd82a1dc",
-  "notes": "Precision soil playtest. 37.5 cm horizontal grid, cutting at lip elevation, automatic digging, backdragging and angle-based grading. T toggles forced spreading. Clay can cling at a shallow dump angle. Falling soil and pushed ridges now use irregular meshes. F9 imports V7 quarries and F5 writes a separate V8 checkpoint. Linux headless checks only. Bulk soil model, Windows visuals and performance pending."
+  "bytes": 17743608,
+  "sha256": "636b87355a5eee898f33ff048493c91df077d7a27965bc8be29e3c7614966320",
+  "notes": "DZ380 digging hotfix. Teeth-first spawn and reset, deliberate stick-in and curl take priority over automatic grading, reduced upward force during active cutting, heel-contact hint. R resets an empty machine to the starting pad. V8 saves retained. Automated Linux tests passed. Windows and hardware input pending."
 }
