@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "product": "GroundShift",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "runtime": "4.8-stable",
   "file": "GroundShift.pck",
-  "bytes": 9149548,
-  "sha256": "d2265a5e6f11c38b6dbbcc125cc63cf5b03f26aaa7ff7bea546be0c0b1d8bf15",
-  "notes": "V0.2 \u2014 corrected bucket mounting, pedal neutral calibration, independent track controls."
+  "bytes": 9540636,
+  "sha256": "f6c590e8d3cba07a443a193bfb06a1126d9c40460c9cd0ca63f322a499626848",
+  "notes": "Live in-cab DRZ machine and grading monitors, real-time simulated RPM, hydraulic load, fuel, MPH, payload mass and grade control. Soil now has distinct sand/loam, clay and gravel density/resistance; bank collapse and loose-soil settling conserve volume and mass. Improved bucket cutting and dumping. C toggles cab; V cycles monitor inspection; Z sets grade; [ and ] adjust by 0.10 m; H toggles telemetry overlay. Existing bindings are retained. V0.2 checkpoints migrate without overwriting the original."
 }
