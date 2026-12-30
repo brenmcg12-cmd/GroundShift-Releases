@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "product": "GroundShift",
-  "version": "0.9.0",
+  "version": "0.9.2",
   "runtime": "4.8-stable",
   "file": "GroundShift.pck",
-  "bytes": 17765720,
-  "sha256": "d584728af4c993d60ceec560d349ea62f239653f1ac5a0dd970534f91d95cf45",
-  "notes": "Quarry graphics and menu playtest. New title and pause menus, machine, job and time selection, graphics presets, volume and fullscreen settings. Terrain relief, new vegetation and skyline, moving soil clumps during scooping. Existing V8 saves supported. Linux headless tests passed. Windows graphics and performance unverified."
+  "bytes": 18539540,
+  "sha256": "c3b966275ce5f67f8c4d81f61ac8c55ebf8f9aba303ca2109e84158178b537e6",
+  "notes": "Combined 0.9.1 and 0.9.2 playtest. Improved bucket filling and settling, tread marks, dust, rain, puddles, wet traction, lighting and machine materials. F6 cycles weather. F7 toggles the bucket camera. The game uses the new Godot scene layout. Visual editing requires the separate source project. V8 checkpoint support retained. Linux headless tests passed. Windows visuals and performance unverified."
 }
